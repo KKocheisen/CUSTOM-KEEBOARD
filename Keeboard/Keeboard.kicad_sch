@@ -13823,7 +13823,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 226.06 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -13909,7 +13909,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 297.18 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -15676,7 +15676,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 226.06 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -16257,7 +16257,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 208.28 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -17778,7 +17778,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 297.18 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -18702,7 +18702,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 190.5 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -18868,7 +18868,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 101.6 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -19471,7 +19471,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 317.5 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -19717,7 +19717,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 137.16 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -20304,7 +20304,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 83.82 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -20390,7 +20390,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 83.82 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -20554,7 +20554,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 83.82 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -20958,7 +20958,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 279.4 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -21045,7 +21045,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 314.96 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -21211,7 +21211,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 101.6 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -22579,7 +22579,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 279.4 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -22903,7 +22903,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 101.6 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -23070,7 +23070,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 332.74 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -23497,7 +23497,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 279.4 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -24579,7 +24579,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 172.72 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -25143,7 +25143,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 154.94 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -25229,7 +25229,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 208.28 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -25473,7 +25473,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 83.82 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -25559,7 +25559,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 190.5 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -26041,7 +26041,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 243.84 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -26388,7 +26388,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 297.18 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -26474,7 +26474,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 119.38 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -26797,7 +26797,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 314.96 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -26883,7 +26883,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 297.18 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -27411,7 +27411,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 190.5 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -29333,7 +29333,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 119.38 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -30308,7 +30308,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 243.84 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -31028,7 +31028,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 119.38 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -31114,7 +31114,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 226.06 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -31358,7 +31358,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 137.16 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -31918,7 +31918,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 261.62 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -32185,7 +32185,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 243.84 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -32511,7 +32511,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 297.18 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -32675,7 +32675,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 314.96 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -32920,7 +32920,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 314.96 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -33109,7 +33109,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 154.94 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -33561,7 +33561,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 226.06 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -33885,7 +33885,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 226.06 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -34131,7 +34131,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 101.6 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -34375,7 +34375,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 261.62 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -34640,7 +34640,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 312.42 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -35115,7 +35115,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 83.82 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -35681,7 +35681,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 154.94 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -35925,7 +35925,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 137.16 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -36171,7 +36171,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 208.28 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -36415,7 +36415,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 279.4 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -36924,7 +36924,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 190.5 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -37271,7 +37271,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 243.84 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -37437,7 +37437,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 261.62 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -37704,7 +37704,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 137.16 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -37780,7 +37780,7 @@
 				)
 			)
 		)
-		(property "Value" "470uF"
+		(property "Value" "470R"
 			(at 69.85 238.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37973,7 +37973,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 226.06 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -38217,7 +38217,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 119.38 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -38858,7 +38858,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 243.84 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -38944,7 +38944,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 137.16 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -39506,7 +39506,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 261.62 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -39592,7 +39592,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 208.28 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -40221,7 +40221,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 172.72 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -40307,7 +40307,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 101.6 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -40471,7 +40471,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 119.38 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -40637,7 +40637,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 172.72 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -41009,7 +41009,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 332.74 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -41589,7 +41589,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 261.62 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -42018,7 +42018,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 243.84 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -42310,7 +42310,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 154.94 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -43407,7 +43407,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 190.5 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -43653,7 +43653,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 154.94 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -44004,7 +44004,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 279.4 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -44667,7 +44667,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 172.72 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -44910,7 +44910,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 208.28 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -45074,7 +45074,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 208.28 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -45240,7 +45240,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 83.82 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -45429,7 +45429,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 101.6 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -45515,7 +45515,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 154.94 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -46466,7 +46466,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 172.72 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -46552,7 +46552,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 119.38 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -47583,7 +47583,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 261.62 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -48090,7 +48090,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 172.72 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -48256,7 +48256,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 279.4 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -48424,7 +48424,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10"
 			(at 341.3252 381 0)
 			(hide yes)
 			(show_name no)
@@ -49735,7 +49735,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 137.16 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -50476,7 +50476,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 190.5 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -51268,7 +51268,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
+		(property "Footprint" "PCM_marbastlib-various:LED_6028R"
 			(at 297.18 375.92 0)
 			(hide yes)
 			(show_name no)
